@@ -1,0 +1,7 @@
+🧠 Mental Health Chatbot (type 'exit' to stop)
+
+You: i feel depressed
+Setting `pad_token_id` to `eos_token_id`:50256 for open-end generation.
+Bot: That's true.  You can't just relax and focus on what is important to you, because it would be a mistake for me to stop doing so anyway! What about your pets? I'm very worried that their fur will go up in flames if they don�t get used to the fact that we are not being careful enough ! How do you like them all ? Do you have dogs or cats , even though my pet has some problems with him??
+You: exit
+Bot: Take care 💙

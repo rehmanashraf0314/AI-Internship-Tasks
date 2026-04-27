@@ -1,0 +1,15 @@
+🩺 Health Chatbot (type 'exit' to stop)
+
+You: how are you?
+Bot: Thank you for asking! I'm here and ready to help you with any general health information you might need today. How can I assist you?
+You: what causes the sore throat?
+Bot: A sore throat can be quite uncomfortable! It's a common symptom and can be caused by several things. Here are some of the most frequent reasons:
+
+*   **Viral Infections:** This is the most common cause. Viruses like those that cause the common cold, the flu, or mononucleosis can irritate your throat.
+*   **Bacterial Infections:** Strep throat, caused by bacteria, is a well-known example.
+*   **Allergies:** If you have allergies, post-nasal drip (mucus dripping down the back of your throat) can lead to irritation and soreness.
+*   **Dry Air:** Breathing dry air, especially at night, can make your throat feel scratchy and sore.
+*   **Irritants:** Exposure to smoke (like cigarette smoke), pollution, or chemical fumes can also irritate your throat.
+*   **Voice Strain:** Overusing your voice, such as from shouting or prolonged speaking, can cause your throat to hurt.
+
+If your sore throat is very painful, lasts a long time, or comes with other worrying symptoms, it's always a good idea to chat with a doctor to find out what's going on and get the best advice!
